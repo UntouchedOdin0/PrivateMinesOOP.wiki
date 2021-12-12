@@ -4,8 +4,7 @@ The following is how a mine type is setup
  
 ```yaml
   Test:
-    file: "structure.dat"
-    priority: 1
+    file: "file.schem"
     resetTime: 5
     materials:
       STONE: 0.9
@@ -22,7 +21,7 @@ This may look slightly complex but I'm here to break it down!
 This is just the name of the mine type.
 
 ### file
-This is the file name what you'll be using remember to add the .dat on the end!
+This is the file name what you'll be using remember to add the .schem on the end!
 
 ### resetTime
 This is just how often the mine will reset in minutes, I recommend about 5 for a medium sized mine.
