@@ -1,7 +1,8 @@
 # Mine Factory
 ## This page explains how to use the Mine Factory of which creates the Private Mines into the world
 
-First of all you're going to need to get the Private Mines Factory instance by using `MineFactory mineFactory = privateMinesAPI().getMineFactory();`
+First of all you're going to need to get the Private Mines Factory instance by using
+`MineFactory mineFactory = privateMinesAPI().getMineFactory();`
 
 You'd also need the Storage by using
 
