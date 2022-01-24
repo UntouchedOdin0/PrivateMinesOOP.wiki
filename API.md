@@ -21,3 +21,15 @@ MineFactory mineFactory = privateMinesAPI.getMineFactory();
 `
 
 You can use the wiki page of Mine Factory linked [here](https://github.com/UntouchedOdin0/PrivateMinesOOP/wiki/API---Mine-Factory) to explain how to use the Mine Factory
+
+## How to access the Mine Storage
+
+The mine storage is where all of the private mines are stored in the system while the server is running and gets populated when the server starts back up.
+
+To access the storage you can use the API linked above in such a way
+
+`
+MineStorage mineStorage = privateMines.getMineStorage();
+`
+
+You can use the wiki page of Mine Storage linked [here](https://github.com/UntouchedOdin0/PrivateMinesOOP/wiki/API---Mine-Storage) to explain how to use the Mine Storage
