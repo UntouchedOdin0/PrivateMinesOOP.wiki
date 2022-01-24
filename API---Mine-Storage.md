@@ -3,11 +3,15 @@
 
 First of all you're going to need to get the Private Mines storage instance by using
 
-`MineStorage mineStorage = privateMinesAPI.getMineStorage();`
+```
+MineStorage mineStorage = privateMinesAPI.getMineStorage();
+```
 
 To check if the player has a mine, you can use
 
-`boolean hasMine = mineStorage.hasWorldEditMine(UUID uuid);`
+```
+boolean hasMine = mineStorage.hasWorldEditMine(UUID uuid);
+````
 
 This'll return true or false if the player has a mine or not.
 
