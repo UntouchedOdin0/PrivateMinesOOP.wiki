@@ -14,8 +14,10 @@ You can either access the Mine Factory or the Mine Storage these are the two mai
 
 The mine factory is what is used to create the actual physical mines, it gathers all of the data from the mine type specified and creates a Private Mine from all of that at the location
 
-To access the storage you can use the API linked above in such a way
+To access the factory you can use the API linked above in such a way
 
 `
 MineFactory mineFactory = privateMinesAPI.getMineFactory();
 `
+
+You can use the wiki page of Mine Factory linked [here](https://github.com/UntouchedOdin0/PrivateMinesOOP/wiki/API---Mine-Factory) to explain how to use the Mine Factory
