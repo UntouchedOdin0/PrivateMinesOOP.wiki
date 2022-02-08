@@ -1,9 +1,17 @@
-* privatemines.give - Permission to give players mines
-* privatemines.delete - Permission to delete players mines
-* privatemines.reset - Permission to reset own mine
-* privatemines.teleport - Permission to teleport to own mine
-* privatemines.teleport.other - Permission to teleport to other players mines
-* privatemines.upgrade - Permission to upgrade a users mine
-* privatemines.create - Permission to create mine structures using either the world edit wand or the magic tool
-* privatemines.setblocks - Permission to set blocks in a mine
-* privatemines.settype - Permission to set a players mine type
+* privatemines.give - Permission to give a player a mine
+* privatemines.delete 
+
+| Sub-Command      | Description | Permission      |
+| -----------------|---------------| ------------- | 
+| give (name)      | right-aligned | 
+| delete (name)    | centered      |
+| reset            | are neat      |
+| teleport         |
+| teleport (name)  | 
+| upgrade (name)   |
+| open             |
+| close            |
+| whitelist (name) |
+| coowner (name)   |
+| tax (amount)     |
+| list             |
