@@ -3,15 +3,15 @@
 
 | Sub-Command      | Description | Permission      |
 | -----------------|---------------| ------------- | 
-| give (name)      | right-aligned | 
-| delete (name)    | centered      |
-| reset            | are neat      |
-| teleport         |
-| teleport (name)  | 
-| upgrade (name)   |
-| open             |
-| close            |
-| whitelist (name) |
-| coowner (name)   |
-| tax (amount)     |
-| list             |
+| give (name)      | Gives a player a mine | 
+| delete (name)    | Delete a players mine      |
+| reset            | Reset a players mine      |
+| teleport         | Teleport to your mine |
+| teleport (name)  | Teleport to another players mine |
+| upgrade (name)   | Upgrade a players mine |
+| open             | Open your mine to the public |
+| close            | Close your mine to the public |
+| whitelist (name) | Whitelist a player into your mine (If mine is closed they can still teleport) |
+| coowner (name)   | Set a player as co-owner |
+| tax (amount)     | Set your mines tax |
+| list             | List all the open mines |
