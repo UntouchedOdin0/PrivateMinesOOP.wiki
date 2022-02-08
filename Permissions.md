@@ -1,6 +1,3 @@
-* privatemines.give - Permission to give a player a mine
-* privatemines.delete 
-
 | Sub-Command        | Description | Permission                                                                      |
 | -------------------|------------------------------------------------------------------------------ | ------------- | 
 | give (name)        | Gives a player a mine                                                         | privatemines.give
