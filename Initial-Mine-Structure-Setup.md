@@ -22,11 +22,3 @@ You place the mineCorner materials in 2 corners as shown in the image below this
 
 There's also a variable in the config of which is called debugMode 
 **only turn this on if asked by a member of support or if you need to find out what's going on, it'll cause a lot of spam in the console!** 
-
-## Exporting the structure
-
-Once you have placed all the blocks required for the plugin, then you can type the command 
-
-Once you've done all that you can go on to creating mine types, to get there just click Next Page below.
-
-Next Page
